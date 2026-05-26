@@ -1,0 +1,28 @@
+*emerald-grove.nvim*  Emerald Grove and Verdant Dawn colorschemes
+
+USAGE                                                        *emerald-grove-usage*
+
+    :colorscheme emerald-grove
+    :colorscheme verdant-dawn
+
+Lua setup:
+
+>lua
+    require("emerald-grove").setup({
+      transparent = false,
+      terminal_colors = true,
+      styles = {
+        comments = true,
+        keywords = true,
+        functions = true,
+        variables = false,
+      },
+    })
+<
+
+SOURCE                                                        *emerald-grove-source*
+
+Based on the VS Code Emerald Grove theme:
+https://github.com/thomaspeklak/emerald-grove-vscode-theme
+
+vim:tw=78:ts=8:noet:ft=help:norl:
